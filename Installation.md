@@ -7,8 +7,8 @@ If you wish to build the latest development code from source, since v1.4 we prov
 _Note: This guide assumes you are using a Windows machine and the build script provided is a Windows batch file. If you wish to use the software on another operating system, you will have to call the Ant compilation commands yourself._    
 
 1. [Download Ant](https://ant.apache.org/bindownload.cgi)    
-2. Unzip Ant to the directory `C:\Ant`. (_Note that the build script assumes this is where your Ant installation is. If you want to put it somewhere different then be prepared to modify the `ant_build.bat` file to have it reference the correct path_.    
+2. Unzip Ant to the directory `C:\Ant`. (*Note that the build script assumes this is where your Ant installation is. If you want to put it somewhere different then be prepared to modify the* `ant_build.bat` *file to have it reference the correct path*.    
 3. Download the [Java Development Kit and Java Runtime Environment](https://www.oracle.com/technetwork/java/javase/downloads/index.html). *We have tested this software using JDK 1.8u201 so you may wish to use the same version.*    
 4. Double click the `ant_build.bat` file to build and run the application.    
 
-*If your build fails and the software does not run then you may need to check the paths set in the `ant_build.bat` file to make sure they are the same on your system.*
+**If your build fails and the software does not run then you may need to check the paths set in the** `ant_build.bat` **file to make sure they are the same on your system.**
