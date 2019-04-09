@@ -3,7 +3,7 @@ The tagged releases within the repository contain `*.jar` files which may be run
 _Note: As images are not embedded, this file must be at the same directory level as the `images` directory for images to be accessible at run-time. This directory structure should be setup automatically when you unzip the archive._    
 
 # Building from Source #
-If you wish to build the latest development code from source, since v1.4 we provide Ant build files to enable you to do this. Clone the repository and checkout the `development` branch to begin.    
+If you wish to build the latest development code from source, since v1.4 we provide Ant build files to enable you to do this. Clone the repository and checkout the `development` branch or simply download and unzip the source from the repository code page to begin.    
 _Note: This guide assumes you are using a Windows machine; the build script provided is a Windows batch file. If you wish to use the software on another operating system, you will need to set the environment variables yourself and then call `ant run` to build and run the software._    
 
 1. [Download Ant](https://ant.apache.org/bindownload.cgi)    
