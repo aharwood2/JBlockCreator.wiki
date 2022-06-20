@@ -13,7 +13,7 @@ This guide assumes you are using a Windows machine; the build script provided is
 1. [Download Ant](https://ant.apache.org/bindownload.cgi)    
 2. Unzip Ant to your chosen directory.    
 :exclamation:**Remember the location of your Ant installation.**
-3. Download the [Java Development Kit](https://www.oracle.com/technetwork/java/javase/downloads/index.html).   
+3. Download the [Java Development Kit](https://www.oracle.com/technetwork/java/javase/downloads/index.html) installer.   
 :exclamation:**As of v1.6 we target Java 14 so recommend at least JDK 14.0.1.**    
 4. Unzip the download and install it by running the executable file.    
 :exclamation:**Remember the location of your JDK installations.**  
